@@ -3,16 +3,16 @@ let btn_2 = document.getElementById("b-2")
 let par = document.getElementById("p")
 let num = 0;
 if (num===0) {
-    par.innerHTML = "you didn't click me"
+    par.innerHTML = "You Didn't Click Me"
 }
 btn_1.addEventListener("click", ()=>{
     num++
-    par.innerHTML = "Times you clicked: "+num
-    if (num >= 11) {
-        par.innerHTML = "please restart"
+    par.innerHTML = "Times You Clicked: "+num
+    if (num >= 16) {
+        par.innerHTML = "Please Restart"
     }
 })
 btn_2.addEventListener("click", ()=>{
     num = 0
-    par.innerHTML = "you didn't click me"
+    par.innerHTML = "You Didn't Click Me"
 })
